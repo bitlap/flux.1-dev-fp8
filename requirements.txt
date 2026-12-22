@@ -1,7 +1,7 @@
 accelerate
 git+https://github.com/huggingface/diffusers.git
 torch
-transformers==4.42.4
+transformers==5.25.0
 xformers
 sentencepiece
 gradio
